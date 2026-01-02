@@ -109,7 +109,7 @@ const Hero = () => {
         }}>
           <div className={styles.imageGlow}></div>
           <img 
-            src="/My-Portfolio/assets/hero/heroImage1.png"
+            src="/assets/hero/heroImage1.png"
             alt="Tharushi Nimnadi - IT Undergraduate and Full-Stack Web Developer" 
             className={styles.heroImg}
           />
